@@ -8,7 +8,7 @@ from datetime import datetime
 import requests
 
 # ==================== CONFIGURATION ====================
-BOT_TOKEN = "8266208357:AAFBx2C-kBL7tkwxrEMQhkw7ZikSQbG9RwM" 
+BOT_TOKEN = "8647449230:AAF37XKzJkqECxV5NUmhyEMliIwXJQqneOw" 
 
 # ==================== AUTHORIZED USERS (TELEGRAM IDs) ====================
 
