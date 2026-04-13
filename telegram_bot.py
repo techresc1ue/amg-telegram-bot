@@ -8,12 +8,12 @@ from datetime import datetime
 import requests
 
 # ==================== CONFIGURATION ====================
-BOT_TOKEN = "8784270471:AAHbpamQpvVJNkEP3gsOL5y8i0x8jaMm8uk" 
+BOT_TOKEN = "8266208357:AAFBx2C-kBL7tkwxrEMQhkw7ZikSQbG9RwM" 
 
 # ==================== AUTHORIZED USERS (TELEGRAM IDs) ====================
 
 AUTHORIZED_USERS = [
-    126890268607,  
+    6890268607,  
 ]
 
 # ==================== BACKUP CONVERTER LOGIC (EXACT SAME AS YOUR C# CODE) ====================
